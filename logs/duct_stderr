@@ -1,0 +1,75 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-15 02:30:40,347 [    INFO] Validating 14 files
+2026-12-15 02:30:54,560 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:30:54,600 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:30:54,902 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:30:54,968 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:30:55,542 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:30:55,586 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-15 02:30:55,589 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+2026-12-15 02:30:56,134 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+2026-12-15 02:30:56,336 [    INFO] [1/14] sub-BPN-OLD-M3/sub-BPN-OLD-M3_ses-20210513-m1_obj-1u1mjbm_ophys.nwb: 9 issues
+2026-12-15 02:30:56,618 [    INFO] [2/14] sub-BPN-OLD-M3/sub-BPN-OLD-M3_ses-20210513-m1_obj-1ph4cqe_ophys.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+2026-12-15 02:30:57,174 [    INFO] [3/14] sub-BPN-M7/sub-BPN-M7_ses-20210527-m1_obj-wuc3ag_ophys.nwb: 9 issues
+2026-12-15 02:30:57,272 [    INFO] [4/14] sub-BPN-OLD-M2/sub-BPN-OLD-M2_ses-20210511-m1_obj-z4hlsa_ophys.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+2026-12-15 02:30:57,652 [    INFO] [5/14] sub-21-07-19-b-act/sub-21-07-19-b-act_ses-20210914-m1_ophys.nwb: 9 issues
+2026-12-15 02:30:57,983 [    INFO] [6/14] sub-BPN-M7/sub-BPN-M7_ses-20210527-m1_obj-ertj5n_ophys.nwb: 9 issues
+2026-12-15 02:30:58,272 [    INFO] [7/14] sub-21-09-20-b-act/sub-21-09-20-b-act_ses-20210920-m1_ophys.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+2026-12-15 02:31:00,473 [    INFO] [8/14] sub-21-10-08-b-act/sub-21-10-08-b-act_ses-20211008-m1_ophys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+2026-12-15 02:31:01,641 [    INFO] [9/14] sub-BPN-M6/sub-BPN-M6_ses-20210526-m1_ophys.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+2026-12-15 02:31:01,929 [    INFO] [10/14] sub-BPN-M6/sub-BPN-M6_ses-zstack-up-94min_ophys.nwb: 9 issues
+2026-12-15 02:31:01,969 [    INFO] [11/14] sub-BPN-OLD-M2/sub-BPN-OLD-M2_ses-20210511-m1_obj-1dyu8zg_ophys.nwb: 9 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+2026-12-15 02:31:04,460 [    INFO] [12/14] sub-21-09-01-b-act/sub-21-09-01-b-act_ses-20210901-m1_ophys.nwb: 3 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+2026-12-15 02:31:05,384 [    INFO] [13/14] sub-BPN-M4/sub-BPN-M4_ses-20210524-m1_obj-uvnt3v_ophys.nwb: 9 issues
+2026-12-15 02:31:05,482 [    INFO] [14/14] sub-BPN-M4/sub-BPN-M4_ses-20210524-m1_obj-1c8nyxo_ophys.nwb: 9 issues
+2026-12-15 02:31:06,639 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 121
+By severity:
+  ERROR: 36
+  WARNING: 71
+  INFO: 14
+By validator:
+  nwbinspector: 107
+  dandi: 14
+By standard:
+  N/A: 107
+  DANDI-LAYOUT: 14
+2026-12-15 02:31:06,639 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.30.37Z-4131.log
+2026-12-15 02:31:07,532 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.15-02.31.07Z-9034.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
